@@ -1,0 +1,11 @@
+# Fixed apt repository
+sudo sed -i 's|http://old-releases.ubuntu.com|http://archive.ubuntu.com|g' /etc/apt/sources.list
+
+# Increased swap space
+sudo fallocate -l 4G /swapfile
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+
+# Fixed Elasticsearch memory
+sudo sysctl -w vm.max_map_count=262144

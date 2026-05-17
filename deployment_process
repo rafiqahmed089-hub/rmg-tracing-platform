@@ -1,0 +1,8 @@
+# Made scripts executable
+chmod +x scripts/*.sh
+
+# Deployed platform
+./scripts/deploy.sh
+
+# Verified all services
+docker-compose ps

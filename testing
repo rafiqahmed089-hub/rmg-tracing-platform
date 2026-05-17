@@ -1,0 +1,12 @@
+# Created test orders
+curl -X POST http://localhost:8000/api/v1/orders \
+  -H "Content-Type: application/json" \
+  -d '{"product_id":"PROD-001","quantity":5,"customer_id":"CUST-001","amount":99.99}'
+
+# Verified traces in Elasticsearch
+curl http://localhost:9200/transaction_traces/_count
+
+# Accessed services in browser
+- Trace Viewer: http://10.0.2.15:8080
+- Swagger UI: http://10.0.2.15:8000/docs
+- RabbitMQ: http://10.0.2.15:15672

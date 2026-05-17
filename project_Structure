@@ -1,0 +1,41 @@
+rmg-tracing-platform/
+├── .gitignore # Excluded files
+├── README.md # Project documentation
+├── PROCESS-DOCUMENTATION.md # This file
+├── docker-compose.yml # Service orchestration
+├── elasticsearch/
+│ └── config/
+│ └── elasticsearch.yml # ES configuration
+├── services/
+│ ├── api-gateway/
+│ │ ├── Dockerfile
+│ │ ├── app.py
+│ │ └── requirements.txt
+│ ├── order-service/
+│ │ ├── Dockerfile
+│ │ ├── app.py
+│ │ └── requirements.txt
+│ ├── inventory-service/
+│ │ ├── Dockerfile
+│ │ ├── app.py
+│ │ └── requirements.txt
+│ ├── payment-service/
+│ │ ├── Dockerfile
+│ │ ├── app.py
+│ │ └── requirements.txt
+│ ├── shipping-service/
+│ │ ├── Dockerfile
+│ │ ├── app.py
+│ │ └── requirements.txt
+│ ├── trace-viewer/
+│ │ ├── Dockerfile
+│ │ ├── app.py
+│ │ └── requirements.txt
+│ └── shared/
+│ └── trace_base.py # Shared tracing library
+└── scripts/
+├── deploy.sh # Deployment script
+├── test.sh # Testing script
+└── setup.sh # Setup script
+
+

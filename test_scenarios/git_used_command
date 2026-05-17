@@ -1,0 +1,12 @@
+# Git configuration
+git config --global user.name "rafiqahmed089-hub"
+git config --global user.email "rafiqahmed089@gmail.com"
+
+# Repository initialization
+git init
+git add .
+git commit -m "Initial commit"
+
+# Remote connection
+git remote add origin https://github.com/rafiqahmed089-hub/rmg-tracing-platform.git
+git push -u origin main

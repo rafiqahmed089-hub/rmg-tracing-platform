@@ -1,0 +1,3 @@
+curl -X POST http://localhost:8000/api/v1/orders \
+  -d '{"product_id":"PROD-001","quantity":5,"customer_id":"CUST-001","amount":99.99}'
+# Returns trace_id, order_id

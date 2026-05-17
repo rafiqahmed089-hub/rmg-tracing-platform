@@ -1,0 +1,7 @@
+# Complete deployment sequence
+cd ~/rmg-tracing-platform
+docker-compose down -v
+docker-compose build --no-cache
+docker-compose up -d
+sleep 30
+docker-compose ps

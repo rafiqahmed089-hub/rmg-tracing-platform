@@ -1,0 +1,5 @@
+API Gateway (8000) → Order Service (8001) → RabbitMQ → Inventory (8002) → Payment (8003) → Shipping (8004)
+↓ ↓ ↓ ↓ ↓
+Redis State ←───── ElasticSearch (9200) ←───── Kibana (5601)
+↓
+Trace Viewer (8080

@@ -1,0 +1,9 @@
+# 1. Get trace_id from order response
+# 2. Query Elasticsearch
+curl "http://localhost:9200/transaction_traces/_search?q=trace_id:TRACE_ID"
+
+# 3. Check service logs
+docker-compose logs inventory-service
+
+# 4. View in Trace Viewer
+http://localhost:8080/?trace=TRACE_ID

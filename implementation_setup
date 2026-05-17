@@ -1,0 +1,10 @@
+
+## 🔧 Implementation Steps
+
+### 1. Environment Setup (VirtualBox Ubuntu 22.04)
+```bash
+# VM Configuration
+- CPU: 4 cores
+- RAM: 8GB (4GB min)
+- Disk: 50GB
+- Network: NAT + Host-Only
