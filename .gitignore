@@ -1,0 +1,65 @@
+# Create comprehensive .gitignore
+cat > .gitignore << 'EOF'
+# Docker volumes and data
+volumes/
+elasticsearch-data/
+redis-data/
+rabbitmq-data/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+.env
+*.key
+*.pem
+*.crt
+*.p12
+secrets/
+credentials/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*.old
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.directory
+*.orig
+
+# Docker
+docker-compose.override.yml
+
+# Swap file
+/swapfile
+
+# VirtualBox shared folders
+sf_*/
+EOF
